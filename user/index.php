@@ -5,22 +5,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wisata Guci - CMS Kearifan Lokal</title>
-    <!-- Bootstrap 5 CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"> -->
     <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"> -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
 </head>
 
 <body class="bg-light">
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow">
         <div class="container">
-            <a class="navbar-brand fw-bold" href="#">
-                <i class="bi bi-tree-fill me-2"></i>Wisata Guci CMS
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+            <div class="logo">
+                <a class="navbar-brand fw-bold" href="#"><img src="../logonavbar.png" alt=""
+                        style="width: 50px; height: 50px;"></a>
+            </div>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav me-auto">
                     <li class="nav-item">
@@ -48,16 +47,15 @@
                     <button class="btn btn-outline-light me-2">
                         <i class="bi bi-box-arrow-in-right me-1"></i>Login
                     </button>
-                    <button class="btn btn-warning">
-                        <i class="bi bi-plus-circle me-1"></i>Post Baru
-                    </button>
                 </div>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <header class="bg-dark text-white py-5">
+    <header class="min-vh-50 text-white py-5 d-flex align-items-center" style="background-image: url(assets/gambar_guci2.jpg);
+        background-size:cover;
+        background-position:center;">
         <div class="container">
             <div class="row align-items-center">
                 <div class="col-lg-8">
@@ -65,27 +63,6 @@
                     <p class="lead mb-4">Website CMS untuk mengenalkan keindahan dan budaya lokal destinasi wisata Guci.
                         Temukan informasi tentang pemandian air panas, curug, spot foto menarik, dan villa penginapan.
                     </p>
-                    <a href="#posts" class="btn btn-success btn-lg me-2">
-                        <i class="bi bi-eye me-1"></i>Jelajahi Konten
-                    </a>
-                    <a href="#" class="btn btn-outline-light btn-lg">
-                        <i class="bi bi-pencil-square me-1"></i>Buat Artikel
-                    </a>
-                </div>
-                <div class="col-lg-4 mt-4 mt-lg-0">
-                    <div class="card bg-secondary bg-opacity-25 border-light">
-                        <div class="card-body">
-                            <h5 class="card-title"><i class="bi bi-info-circle me-2"></i>Fitur CMS</h5>
-                            <ul class="list-unstyled">
-                                <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Kelola postingan
-                                    artikel</li>
-                                <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Kategori
-                                    terorganisir</li>
-                                <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Upload gambar</li>
-                                <li><i class="bi bi-check-circle text-success me-2"></i>Statistik pengunjung</li>
-                            </ul>
-                        </div>
-                    </div>
                 </div>
             </div>
         </div>
@@ -354,29 +331,6 @@
                             </div>
                         </div>
                     </div>
-
-                    <!-- CMS Actions Card -->
-                    <div class="card shadow-sm">
-                        <div class="card-header bg-dark text-white">
-                            <h5 class="mb-0"><i class="bi bi-gear me-2"></i>CMS Actions</h5>
-                        </div>
-                        <div class="card-body">
-                            <div class="d-grid gap-2">
-                                <button class="btn btn-success">
-                                    <i class="bi bi-plus-circle me-2"></i>Buat Post Baru
-                                </button>
-                                <button class="btn btn-outline-primary">
-                                    <i class="bi bi-folder me-2"></i>Kelola Kategori
-                                </button>
-                                <button class="btn btn-outline-secondary">
-                                    <i class="bi bi-people me-2"></i>Kelola User
-                                </button>
-                                <button class="btn btn-outline-info">
-                                    <i class="bi bi-bar-chart me-2"></i>Statistik
-                                </button>
-                            </div>
-                        </div>
-                    </div>
                 </div>
             </div>
         </section>
@@ -426,7 +380,8 @@
     </footer>
 
     <!-- Bootstrap JS Bundle with Popper -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script> -->
+    <script src="assets/js/bootstrap.min.js"></script>
 
     <!-- Simple JavaScript untuk interaksi -->
     <script>
